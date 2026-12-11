@@ -1,0 +1,153 @@
+{
+  "age_statistics": 25,
+  "analysis_attributes": {
+    "email_count": {
+      "original_counts": [
+        9997661,
+        10002051,
+        10000713,
+        10002670,
+        9996905
+      ],
+      "uniform_integers_inclusive": [
+        0,
+        4
+      ]
+    },
+    "has_license": {
+      "original_counts": [
+        25000540,
+        24999460
+      ],
+      "uniform_integers_inclusive": [
+        0,
+        1
+      ]
+    },
+    "independent_draws": true,
+    "used_for_grouping_or_diversity": false
+  },
+  "conditions": 450,
+  "health_age_bands": [
+    [
+      15,
+      29
+    ],
+    [
+      30,
+      44
+    ],
+    [
+      45,
+      59
+    ],
+    [
+      60,
+      62
+    ],
+    [
+      63,
+      64
+    ]
+  ],
+  "k": {
+    "max": 25,
+    "min": 1,
+    "step": 1
+  },
+  "l": {
+    "max": 6,
+    "min": 1,
+    "step": 1
+  },
+  "layouts": [
+    "town_age1",
+    "town_age5",
+    "municipality_age5"
+  ],
+  "original": {
+    "age63plus_people": 2106737.0,
+    "age63plus_rare_pct": 12.007004196537109,
+    "age_sd": 14.107778495952155,
+    "age_stats": {
+      "cv_pct": 33.942207445448446,
+      "entropy_bits": 5.623343322399715,
+      "excess_kurtosis": -1.1393594326414012,
+      "iqr": 24.0,
+      "mad": 12.0,
+      "max": 64.0,
+      "mean": 41.56411606,
+      "mean_abs_dev": 12.196059460209185,
+      "median": 43.0,
+      "min": 15.0,
+      "mode": 50.0,
+      "p01": 15.0,
+      "p05": 18.0,
+      "p10": 21.0,
+      "p90": 60.0,
+      "p90_p10": 39.0,
+      "p95": 62.0,
+      "p99": 64.0,
+      "q1": 30.0,
+      "q3": 54.0,
+      "quartile_deviation": 12.0,
+      "range": 49.0,
+      "sd": 14.107778495952155,
+      "skewness": -0.21131593162324333,
+      "variance": 199.02941409085005
+    },
+    "category_counts": [
+      31914415,
+      8305068,
+      1579781,
+      4162486,
+      2610490,
+      1427760
+    ],
+    "mean_age": 41.56411606,
+    "people": 50000000,
+    "rare_pct": 3.159562
+  },
+  "percent_weights_codes_1_through_5": [
+    [
+      10,
+      1,
+      7,
+      4,
+      2
+    ],
+    [
+      15,
+      2,
+      8,
+      5,
+      3
+    ],
+    [
+      20,
+      4,
+      9,
+      6,
+      3
+    ],
+    [
+      24,
+      6,
+      10,
+      6,
+      4
+    ],
+    [
+      26,
+      12,
+      10,
+      6,
+      4
+    ]
+  ],
+  "population_size": 50000000,
+  "rare_code": 2,
+  "seed": 2026,
+  "towns": 96256,
+  "towns_per_municipality": 64
+}
